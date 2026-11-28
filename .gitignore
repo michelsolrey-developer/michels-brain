@@ -1,0 +1,26 @@
+# Claves y secretos: nunca a GitHub
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencias y entornos (se reinstalan)
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# OpenMontage: se reinstala desde su repositorio público (ver 06-herramientas/README.md)
+06-herramientas/OpenMontage/
+
+# Basura del sistema y cachés
+.DS_Store
+.cache/
+*.log
+
+# Archivos de trabajo locales de las skills
+.oil-ui/
+.impeccable/hook.cache.json
+.impeccable/hook.pending.json
