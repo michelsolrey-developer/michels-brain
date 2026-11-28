@@ -31,8 +31,13 @@ Las instrucciones para Claude están en `CLAUDE.md`. Este archivo es para mí.
 
 - No mover ni renombrar esta carpeta, ni `skills/` ni `agents/`: los enlaces de `~/.claude` dejarían de funcionar.
   Si hace falta moverla: `ln -sfn "<nueva ruta>/skills" ~/.claude/skills` y `ln -sfn "<nueva ruta>/agents" ~/.claude/agents`.
-- Las skills con `.git` (por ejemplo `ghost-editor`) se actualizan con `git pull`, y eso puede pisar mis cambios.
-  Revisar antes con `git status`.
+- Esta carpeta está en un repositorio **privado** de GitHub: `michelsolrey-developer/michels-brain`. Las sesiones de
+  Claude en la nube lo usan para tener mis skills, agentes y notas (vía `.claude/skills` y `.claude/agents`).
+  Para subir cambios, pedirle a Claude «sincroniza el cerebro» (hace commit y push).
+- No se suben: claves (`.env`), `node_modules`, entornos de Python ni `06-herramientas/OpenMontage`
+  (se reinstala; ver `06-herramientas/README.md`).
+- `ghost-editor`, `img2threejs` y `awesome-design-md` ya no son repositorios propios: su historial de Git está guardado en
+  `~/.michels-brain-backups/git-anidados-2026-11-28/`. Para actualizarlos, volver a descargarlos y revisar qué cambió.
 - Nada de contraseñas ni claves en las notas. `skills/ghost-editor/.env` tiene la clave de Gemini: no compartirla.
 
 ## Lo que vive fuera de esta carpeta

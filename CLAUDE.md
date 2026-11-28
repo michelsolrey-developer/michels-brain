@@ -50,6 +50,15 @@ escribe. Si una respuesta tuya contradice ese perfil, el perfil gana.
   `ln -sfn "<nueva ruta>/skills" ~/.claude/skills` y `ln -sfn "<nueva ruta>/agents" ~/.claude/agents`, y reconstruir
   el entorno de OpenMontage (`make setup` dentro de su carpeta, tras apartar `.venv`).
 
+## Sincronizar con GitHub
+
+- La carpeta es un repositorio privado: `michelsolrey-developer/michels-brain` (rama `main`). Las sesiones en la nube
+  trabajan sobre él.
+- Cuando Michel pida «sincroniza el cerebro», o al terminar cambios importantes si él lo pide: revisa `git status`,
+  comprueba que no se suba ninguna clave ni archivo `.env`, haz commit con un mensaje claro en español y haz push.
+  En una sesión en la nube, haz `git pull` antes de empezar y push al terminar.
+- Nunca subas `06-herramientas/OpenMontage`, `node_modules`, `.venv` ni nada que el `.gitignore` excluya.
+
 ## Lo que no va aquí
 
 - Contraseñas, claves de API o datos bancarios: nunca en estas notas. (La única excepción existente es
