@@ -18,6 +18,7 @@ escribe. Si una respuesta tuya contradice ese perfil, el perfil gana.
 | `04-conocimiento/` | Lo aprendido | `notas/` (aprendizajes propios) y `referencias/` (material externo como `awesome-design-md`). |
 | `05-diario/` | Registro | Un archivo por día o semana (`AAAA-MM-DD.md`): qué se hizo, qué se decidió y por qué. |
 | `06-herramientas/` | Herramientas completas | Proyectos que se usan abriendo una sesión de Claude Code dentro de su carpeta, con su propio `CLAUDE.md` y skills (por ejemplo `OpenMontage/`, estudio de vídeo). No editar su código salvo que Michel lo pida. |
+| `07-proyectos/` | Proyectos con repositorio propio | Por ejemplo `web-personal/` (repo `michelsolrey-developer/personal-website`, se publica en el proyecto `personalwebsite` de Vercel). Cada uno tiene su propio Git: no se sube al repo del cerebro. |
 | `99-archivo/` | Cerrado | Negocios, ideas o proyectos que ya no están activos. Nunca se borra nada: se archiva. |
 | `skills/`, `agents/` | Herramientas | Skills y agentes de Claude Code. `~/.claude/skills` y `~/.claude/agents` enlazan aquí: **no mover ni renombrar**. |
 

@@ -24,3 +24,6 @@ __pycache__/
 .oil-ui/
 .impeccable/hook.cache.json
 .impeccable/hook.pending.json
+
+# Proyectos con su propio repositorio de GitHub
+07-proyectos/web-personal/
