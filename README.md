@@ -31,7 +31,7 @@ Las instrucciones para Claude están en `CLAUDE.md`. Este archivo es para mí.
 
 - No mover ni renombrar esta carpeta, ni `skills/` ni `agents/`: los enlaces de `~/.claude` dejarían de funcionar.
   Si hace falta moverla: `ln -sfn "<nueva ruta>/skills" ~/.claude/skills` y `ln -sfn "<nueva ruta>/agents" ~/.claude/agents`.
-- Esta carpeta está en un repositorio **privado** de GitHub: `michelsolrey-developer/michels-brain`. Las sesiones de
+- Esta carpeta está en un repositorio **público** de GitHub (cualquiera puede leerlo): `michelsolrey-developer/michels-brain`. Las sesiones de
   Claude en la nube lo usan para tener mis skills, agentes y notas (vía `.claude/skills` y `.claude/agents`).
   Para subir cambios, pedirle a Claude «sincroniza el cerebro» (hace commit y push).
 - No se suben: claves (`.env`), `node_modules`, entornos de Python ni `06-herramientas/OpenMontage`

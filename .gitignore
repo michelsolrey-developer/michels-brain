@@ -27,3 +27,9 @@ __pycache__/
 
 # Proyectos con su propio repositorio de GitHub
 07-proyectos/web-personal/
+
+# Skills de trabajo en Permut: mencionan clientes, emails e IDs de Notion. Solo en local (el repo es público).
+skills/actualizar-ficha-notion/
+skills/cierre-dia/
+skills/daily-radar/
+skills/meeting-prep/

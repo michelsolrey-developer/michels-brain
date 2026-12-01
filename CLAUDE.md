@@ -53,8 +53,12 @@ escribe. Si una respuesta tuya contradice ese perfil, el perfil gana.
 
 ## Sincronizar con GitHub
 
-- La carpeta es un repositorio privado: `michelsolrey-developer/michels-brain` (rama `main`). Las sesiones en la nube
-  trabajan sobre él.
+- La carpeta es un repositorio **público** (decisión de Michel, 2026-12-01): `michelsolrey-developer/michels-brain`
+  (rama `main`). Las sesiones en la nube trabajan sobre él. **Todo lo que se sube lo puede leer cualquiera.**
+- Antes de cada push, revisa qué se va a subir y avisa a Michel si hay datos de clientes, cifras de negocio no
+  públicas, datos personales o notas privadas. No subas nada de eso sin su visto bueno expreso.
+- Las skills de trabajo en Permut (`actualizar-ficha-notion`, `cierre-dia`, `daily-radar`, `meeting-prep`) son solo
+  locales: están en `.gitignore`. Si se crea otra skill con datos de clientes o del trabajo, añádela también ahí.
 - Cuando Michel pida «sincroniza el cerebro», o al terminar cambios importantes si él lo pide: revisa `git status`,
   comprueba que no se suba ninguna clave ni archivo `.env`, haz commit con un mensaje claro en español y haz push.
   En una sesión en la nube, haz `git pull` antes de empezar y push al terminar.
